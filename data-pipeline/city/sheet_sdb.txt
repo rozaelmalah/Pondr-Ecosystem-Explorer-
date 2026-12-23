@@ -1,0 +1,100 @@
+# row|name|code   (startup-db rows 391-489)
+391|257|GR
+392|AGES Energy|ST
+393|agRE.tech|SO
+394|Airovation Technologies|CC
+395|Astoria Cyber|GR
+396|BazzTec|ST
+397|Carbonade|HY
+398|CarbonBlue|CC
+399|CarboNGV Ltd|HY
+400|Carrar|ST
+401|Cheel|ST
+402|DFM Power|GR
+403|Electreon|EV
+404|ElementAiry Energy|ST
+405|Emmesh|ST
+406|Everywhen Energy|GR
+407|EYWA Energy|GR
+408|First Airborne|WI
+409|Galooli|GR
+410|HydriGy|HY
+411|Immedia Power|GR
+412|IonFlux|HY
+413|LAVA Energy|ST
+414|LiGenerate|ST
+415|MayMaan|HY
+416|Metryon Technologies Labs|HY
+417|NanoTherma|GR
+418|NATAN Energy|ST
+419|nGrid Energy|GR
+420|NitroFix|HY
+421|nT-Tao|WI
+422|Nuel Advanced Technologies|HY
+423|OFFdeGRID|GR
+424|Organuz|SO
+425|Phinergy|ST
+426|PlantyFuel|HY
+427|Qool Energy|HY
+428|Quinix Power|ST
+429|RepAir Carbon|CC
+430|Salion Energy|ST
+431|SolarWine|SO
+432|SolCold|SB
+433|TeraLight|SO
+434|ThermagiX|CC
+435|TurboGen|GR
+436|Voltify|EV
+437|WEM Energy|GR
+438|XtraLit|ST
+439|Aquarius Spectrum|WA
+440|Aquatis|WA
+441|ASTERRA|WA
+442|BioCastle Water Technologies|WA
+443|Ceal Minerals|WA
+444|Climate-Eyes|WA
+445|CQM WATER|WA
+446|CyWat Technologies|WA
+447|DataPond|WA
+448|EZPack Water|WA
+449|Filter Art|WA
+450|Hydrantech|WA
+451|Lishtot|WA
+452|Nano Water Purification Technology Ltd.|WA
+453|NeuronBox|WA
+454|PerCiv|WA
+455|RealiteQ|WA
+456|VBact|WA
+457|Water Trekker AI|WA
+458|Watergen|WA
+459|Watersight|WA
+460|WINT Water Intelligence|WA
+461|Civ Robotics|CO
+462|Emma Sensing|IN
+463|Exodigo|IN
+464|FlyScope Technologies|IN
+465|Okibo|CO
+466|Prisma Photonics|IN
+467|Shahaf PY|CO
+468|vHive|IN
+469|Autofleet|MO
+470|Endfills|WC
+471|enVerid Systems|SB
+472|EVERSENSE|PS
+473|FARO Emergency Solutions|PS
+474|Firewave|PS
+475|Tondo Smart|LC
+476|UBQ Materials|WC
+477|Viziblezone|MO
+478|DisperseBio|BI
+479|Eco2Protein|BE
+480|Enervibe|BE
+481|Gett|BS
+482|High Lander|BS
+483|Imagry|BS
+484|MIA Dynamics|BS
+485|N-Drip|BI
+486|Neli Microturbines|BE
+487|Otonomo|BS
+488|Sequent Tech|BS
+489|Via Transportation|BS
