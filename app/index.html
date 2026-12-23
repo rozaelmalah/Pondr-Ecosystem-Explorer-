@@ -277,6 +277,7 @@ svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke
     <div style="font-size:15px;font-weight:500">About this project</div>
     <div style="font-size:14px;line-height:1.5" id="ab1">Pondr turns a 1,367-row spreadsheet of Israeli healthtech companies into a swipe game for an Innovation Center's open-innovation scouting. Each startup is a koi: catch it, release it, or mark it as a maybe for later.</div>
     <div style="font-size:14px;line-height:1.5" id="ab2"><b style="font-weight:500">What it achieves:</b> first-round screening in hours instead of days, AI-tagged clinical areas on every company, the murky "unclear" ones fixed along the way, and a committee-ready shortlist in Excel.</div>
+    <div style="font-size:14px;line-height:1.5;background:#fff6e5;color:#6b3d00;border-radius:14px;padding:10px 12px" id="abSrc">🙏 Data comes from <a href="https://github.com/mluggy/techmap" target="_blank" rel="noopener" style="color:inherit;font-weight:500">techmap</a> by <a href="https://github.com/mluggy" target="_blank" rel="noopener" style="color:inherit;font-weight:500">Michael Lugassy</a>, an open map of Israeli tech companies. It made Pondr possible. Thank you, Michael!</div>
     <div class="muted">Product case study by Roza. My vision, UX and product decisions; AI agents built it. Idea to production in one day.</div>
     <div style="font-size:14px;line-height:1.5;background:#eef7fd;color:#0b3d6b;border-radius:14px;padding:10px 12px">Pondr is growing into more fields. Want a pond for your domain? Write to <a href="mailto:rozaminov3@gmail.com" style="color:inherit">rozaminov3@gmail.com</a>.</div>
     <button class="btn sm" id="tourBtn" style="align-self:flex-start">Watch the quick demo</button>
@@ -426,6 +427,7 @@ function setSound(on){soundOn=on;if(on){unlockIOS();if(initAudio()){const r=AC.r
 const DOMAINS={
  health:{key:'health',file:'/data/companies.json',name:'Healthtech',
   tag:'Fish out your next healthtech partner.',count:'~1,300 Israeli healthtech startups',phrase:'Israeli healthtech startups',
+  src:'🙏 Data comes from <a href="https://github.com/mluggy/techmap" target="_blank" rel="noopener" style="color:inherit;font-weight:500">techmap</a> by <a href="https://github.com/mluggy" target="_blank" rel="noopener" style="color:inherit;font-weight:500">Michael Lugassy</a>, an open map of Israeli tech companies. It made Pondr possible. Thank you, Michael!',
   ab1:'Pondr turns a 1,367-row spreadsheet of Israeli healthtech companies into a swipe game for an Innovation Center’s open-innovation scouting. Each startup is a koi: catch it, release it, or mark it as a maybe for later.',
   ab2:'<b style="font-weight:500">What it achieves:</b> first-round screening in hours instead of days, AI-tagged clinical areas on every company, the murky "unclear" ones fixed along the way, and a committee-ready shortlist in Excel.',
   teamHint:'e.g. your hospital, HMO or unit',
@@ -442,6 +444,7 @@ const DOMAINS={
   tour3:['Pick your waters','Choose broad categories like AI-Native or Medical Devices, then narrow by clinical area if you want.',['AI-Native','Digital','Devices','Nutrition','Mental Health','Oncology']]},
  city:{key:'city',file:'/data/city.json',name:'Smart City, Energy & Infrastructure',
   tag:'Fish out your next Smart City, Energy & Infrastructure partner.',count:'~490 Israeli startups',phrase:'Israeli smart city, energy and infrastructure startups',
+  src:'🙏 Data comes from <a href="https://github.com/mluggy/techmap" target="_blank" rel="noopener" style="color:inherit;font-weight:500">techmap</a> by <a href="https://github.com/mluggy" target="_blank" rel="noopener" style="color:inherit;font-weight:500">Michael Lugassy</a>, an open map of Israeli tech companies, plus 99 companies from <a href="https://github.com/tensorspace-ai/startup-db" target="_blank" rel="noopener" style="color:inherit;font-weight:500">startup-db</a>. They made this pond possible. Thank you!',
   ab1:'Pondr turns a list of ~490 Israeli smart city, energy and infrastructure startups into a swipe game for open-innovation scouting. Each startup is a koi: catch it, release it, or mark it as a maybe for later.',
   ab2:'<b style="font-weight:500">What it achieves:</b> first-round screening in hours instead of days, AI tags on every company (who it serves, hardware or software, AI-based), and a committee-ready shortlist in Excel.',
   teamHint:'e.g. your city, utility or unit',
@@ -463,7 +466,7 @@ function setDomainVars(d){DOMAIN=DOMAINS[d]?d:'health';DOM=DOMAINS[DOMAIN];
  ({TYPES,TYPE_LABEL,TYPE_COL,AREAS,SERVES,DEMO_IDS}=DOM);
  MACROS=[{n:'AI-Native',f:c=>c.ai},...TYPES.map(t=>({n:TYPE_LABEL[t],f:c=>c.t===t}))];
  try{S.dem.prof.waters=DOM.demoWaters.slice();DEMO_TEAM_REC=null;}catch(e){/* first call runs before S exists */}
- const t=document.getElementById('wTag');if(t){t.textContent=DOM.tag;document.getElementById('wCount').textContent=DOM.count;t.style.fontSize=DOM.tag.length>45?'22px':'25px';t.style.maxWidth=DOM.tag.length>45?'330px':'300px';document.getElementById('ab1').textContent=DOM.ab1;document.getElementById('ab2').innerHTML=DOM.ab2;}}
+ const t=document.getElementById('wTag');if(t){t.textContent=DOM.tag;document.getElementById('wCount').textContent=DOM.count;t.style.fontSize=DOM.tag.length>45?'22px':'25px';t.style.maxWidth=DOM.tag.length>45?'330px':'300px';document.getElementById('ab1').textContent=DOM.ab1;document.getElementById('ab2').innerHTML=DOM.ab2;const _src=document.getElementById('abSrc');if(_src&&DOM.src)_src.innerHTML=DOM.src;}}
 let loadedDomain=null;
 async function loadDomain(d){setDomainVars(d);rememberDomain(DOMAIN);if(loadedDomain===DOMAIN)return;
  const res=await fetch(DOM.file);if(!res.ok)throw new Error('data '+res.status);S.base=await res.json();loadedDomain=DOMAIN;setExtra(S.extraRaw||[]);}

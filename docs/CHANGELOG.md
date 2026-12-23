@@ -1,5 +1,10 @@
 # Changelog
 
+## V3.1 · 2026-12-23 · Credit and security
+- About: a thank-you to [techmap](https://github.com/mluggy/techmap) by Michael Lugassy, the source of Pondr's company data, with links. The city pond also credits [startup-db](https://github.com/tensorspace-ai/startup-db).
+- Database: `07-hardening.sql` applied. Internal helper functions can no longer be called by signed-out visitors, and `my_email()` has a fixed search path.
+- Account security: two-factor sign-in on the hosting, database and code accounts.
+
 ## V3.0 · 2026-11-26 · A second pond
 - New pond for **Smart City, Energy & Infrastructure** at `/#city`, with its own welcome line, 488 companies, 4 groups and 19 subcategories, and a demo at `/#city-demo`.
 - Accounts, teams, invites, suggestions and funnel counts belong to one pond; the two ponds never see each other.

@@ -2,8 +2,8 @@
 
 What's planned next, in rough order. Ideas and feedback are welcome.
 
-## Next (V3.1)
-- **Credit techmap in the app**: a thank-you to Michael Lugassy and a link to [techmap](https://github.com/mluggy/techmap) in Profile → About.
+## Next
+- **Email confirmation**: send sign-up emails from a dedicated sender, then require confirming the address before joining a team.
 
 ## Then (V3)
 - **Fresh data.** Refresh the healthtech list from techmap (it has grown from 1,367 to over 1,800 health companies) without losing anyone's picks, notes or fixes.
