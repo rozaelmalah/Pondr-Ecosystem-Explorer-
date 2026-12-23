@@ -29,6 +29,11 @@ One app, one entry link per pond: `/` for healthtech and `/#city` for Smart City
 - **SQL functions** handle every sensitive action and check permissions inside: sign-up into a pond, create / leave a team, invite and accept, approve suggestions, owner admin views, and the public read-only shortlist link (`/#list=<token>`).
 - The scripts in `database/` are numbered in the order they were run, and each one is safe to run again.
 
+## Backups
+
+Supabase's free plan has no automatic backups, so the owner keeps private snapshots of the database (people, picks, notes, teams) **off GitHub**.
+Backups contain email addresses and private notes: they must never be committed to this public repository, and `.gitignore` blocks the usual file names (`PRIVATE*`, `*pondr-backup*`).
+
 ## Company IDs
 
 Every company's permanent ID is its Israeli company registration number, so picks, notes and fixes survive data refreshes. Companies without one get a temporary `u…` ID until it is found; a refresh never overwrites or removes them.

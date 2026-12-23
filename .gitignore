@@ -5,3 +5,11 @@
 .vercel/
 node_modules/
 __pycache__/
+
+# ⚠️ PRIVATE database backups (emails, picks, notes): NEVER commit these.
+# They live only on Roza's Mac in "PRIVATE-Pondr-backups-never-upload".
+PRIVATE*
+PRIVATE*/
+*Pondr-backups*
+*pondr-backup*
+*backup*.json
