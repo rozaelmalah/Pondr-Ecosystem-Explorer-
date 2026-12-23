@@ -6,7 +6,7 @@ files=[]
 for dp,_,fs in os.walk(ROOT):
   for f in fs:
     p=os.path.join(dp,f);rel=os.path.relpath(p,ROOT)
-    if rel in SKIP or rel.endswith(('.sql','.md')) or rel.startswith('.') or '/.' in rel:continue
+    if rel in SKIP or not rel.endswith(('.html','.js','.css','.json','.webmanifest','.png','.svg','.ico')) or rel.startswith('.') or '/.' in rel:continue
     b=open(p,'rb').read()
     files.append({'file':rel,'data':base64.b64encode(b).decode(),'encoding':'base64'})
 body={'name':'pondr','files':files,'target':'production','projectSettings':{'framework':None,'buildCommand':None,'outputDirectory':None,'installCommand':None}}
