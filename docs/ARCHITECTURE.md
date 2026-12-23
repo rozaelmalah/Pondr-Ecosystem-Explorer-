@@ -3,7 +3,7 @@
 ## Overview
 
 ```
-Phone / browser ──► Vercel (static files)        app/index.html, app/data/*.json, icons, PWA files
+Phone / browser ──► Vercel (static files)        app/index.html, css/, js/, data/*.json, icons, PWA files
        │
        └────────► Supabase                       Postgres + Auth + row-level security + SQL functions
 ```
@@ -12,7 +12,28 @@ There is no custom server. The page runs entirely in the browser; everything sha
 
 ## Front end (`app/`)
 
-- `index.html`: the whole app in one file. Plain JavaScript, no framework, no build step.
+- `index.html`: the screens' markup. It loads `css/styles.css` and the scripts in `js/` in order.
+- `css/styles.css`: the koi pond theme.
+- `js/`: plain JavaScript, no framework, no build step. The files load in numbered order and share one set of globals:
+  - `01-core.js`: Small helpers used everywhere: $ / $$ selectors, HTML escaping, SVG icons.
+  - `02-pond.js`: The animated koi pond: koi patterns, water light (Voronoi caustics), lily pads, ripples.
+  - `03-sound.js`: Synthesized pond sounds (Web Audio) and the sound on/off setting.
+  - `04-domains.js`: The two ponds (healthtech, smart city) and the app state.
+  - `05-backend.js`: Supabase: saving swipes, notes, fixes and profile; loading the team.
+  - `06-auth.js`: Sign in, sign up, passwords, and anonymous funnel counts.
+  - `07-teams.js`: Users and teams: demo teammates, added companies, notifications, Your team.
+  - `08-suggestions.js`: Suggest a fix or a company, and My suggestions.
+  - `09-admin.js`: Owner admin: review queue, people, teams, funnel.
+  - `10-shortlist.js`: Public read-only team shortlist page (#list=TOKEN) and its Excel export.
+  - `11-navigation.js`: Screens, tab bar, toasts, splash and welcome.
+  - `12-onboarding.js`: Hi screen and Net (choose your waters).
+  - `13-swipe.js`: The swipe deck: cards, gestures, catch / release / maybe, undo.
+  - `14-sheets.js`: Bottom sheets: notes, Fix-it, company details.
+  - `15-catch.js`: Catch list: my picks and the team view, Excel export.
+  - `16-stats-profile.js`: Stats and Profile screens.
+  - `17-search.js`: Search all companies.
+  - `18-tour.js`: The quick demo tour.
+  - `19-boot.js`: Start-up: pick the pond from the link, restore the session, show the first screen.
 - `data/companies.json` (healthtech) and `data/city.json` (Smart City, Energy & Infrastructure): the company lists, loaded by the pond the visitor is in.
 - `config.js`: the Supabase project URL and its **publishable** key. This key is meant to be public; it only lets a visitor do what the database's access rules allow.
 - `manifest.webmanifest`, `sw.js`, `icons/`: install to the home screen (PWA).

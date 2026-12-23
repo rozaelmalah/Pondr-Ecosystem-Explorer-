@@ -36,7 +36,7 @@ See [Data sources and licenses](DATA-LICENSE.md).
 
 A product case study by Roza Elmaleh: product vision, UX and every product decision are hers; AI coding agents (Claude) wrote the code. Idea to production in one day, then iterated with real users.
 
-- **Front end:** one static page (`app/index.html`), no framework and no build step, installable on a phone as a PWA. Animated koi pond, water sounds, swipe gestures.
+- **Front end:** plain JavaScript split into 19 focused modules (`app/js/`), one stylesheet (`app/css/`) and a small HTML shell. No framework and no build step; installable on a phone as a PWA. Animated koi pond, water sounds, swipe gestures.
 - **Back end:** [Supabase](https://supabase.com): Postgres, email sign-in, row-level security on every table, and database functions for every sensitive action (sign-up, teams, invites, suggestions, admin).
 - **Hosting:** [Vercel](https://vercel.com).
 
@@ -45,7 +45,7 @@ More in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). What's next: [docs/ROADMAP
 ## Repository
 
 ```
-app/             the web app as deployed (index.html, data/, icons/, PWA files)
+app/             the web app as deployed: index.html (markup), css/, js/ (modules), data/, icons/, PWA files
 database/        Supabase SQL, numbered in the order it was run
 data-pipeline/   scripts that built and tagged the Smart City data
 docs/            architecture, roadmap, changelog, screenshots

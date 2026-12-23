@@ -1,5 +1,8 @@
 # Changelog
 
+## V3.2 · 2026-12-23 · Real code structure
+- The single 141 KB page is now a proper project: an HTML shell, `css/styles.css`, and 19 JavaScript modules in `js/` (pond, sound, ponds, backend, sign-in, teams, suggestions, admin, shortlist, swipe, catch, stats, search, tour…). Same app, same behavior.
+
 ## V3.1 · 2026-12-23 · Credit and security
 - About: a thank-you to [techmap](https://github.com/mluggy/techmap) by Michael Lugassy, the source of Pondr's company data, with links. The city pond also credits [startup-db](https://github.com/tensorspace-ai/startup-db).
 - Database: `07-hardening.sql` applied. Internal helper functions can no longer be called by signed-out visitors, and `my_email()` has a fixed search path.
